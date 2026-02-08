@@ -1,0 +1,32 @@
+{
+  "meta": { "night": 999, "theme": "silent" },
+  "nodes": {
+    "root": {
+      "id": "root",
+      "speaker": "Silas",
+      "text": "More... just one more clear one. Please.",
+      "jitter_intensity": 0.5,
+      "next": "apathy"
+    },
+    "apathy": {
+      "id": "apathy",
+      "speaker": "Silas",
+      "text": "I don't care about the rain. I don't care about the static. I just want the white noise.",
+      "jitter_intensity": 0.5,
+      "next": "gone"
+    },
+    "gone": {
+      "id": "gone",
+      "speaker": "Narrative",
+      "text": "He doesn't look at you. He looks through you. There is no one left inside.",
+      "sfx": "heart_monitor_flatline",
+      "next": "credits"
+    },
+    "credits": {
+      "id": "credits",
+      "speaker": "SYSTEM",
+      "text": "GAME OVER: EMPTY SHELL [DEPENDENCY CRITICAL]",
+      "type": "end_game"
+    }
+  }
+}

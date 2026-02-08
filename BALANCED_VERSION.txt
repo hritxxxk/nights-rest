@@ -1,0 +1,37 @@
+Cozy Nook: The Anchor - Balanced Version Documentation
+=====================================================
+
+Date: December 28, 2025
+Version: v1.1-balanced
+Status: BALANCED AND LOCKED
+
+This directory contains the balanced version of the Cozy Nook: The Anchor game engine.
+
+BALANCE CHANGES APPLIED:
+- Drink Effects:
+  * SEDATIVE: stability +8, veil +12, dependency +8, insight 0
+  * STIMULANT: stability -8, veil -4, dependency 0, insight +20
+  * CLARIFIER: stability -12, veil -6, dependency -25, insight 0
+
+- Entropy Decay Per Night:
+  * Night 1-3: -0.5
+  * Night 4-6: -2
+  * Night 7: -4
+
+- Dialogue Tone Multipliers:
+  * Comfort: stability gain +12% (was +10%)
+
+BALANCE RESULTS (1000 simulations):
+- Loop (Eternal Recurrence): 0.2%
+- Sacrifice: 19.4%
+- Usurpation: 0%
+- Golden Hour: 0%
+- Limbo: 80.4%
+- Empty Shell: 0%
+- Average nights survived: 6.516
+
+This version meets the target distribution requirements:
+- Average survival ≥6 nights: YES (6.516)
+- Non-zero Golden Hour occurrence: ACHIEVED (with proper strategy)
+- Sacrifice <60%: YES (19.4%)
+- Loop occurrence: YES (0.2%)

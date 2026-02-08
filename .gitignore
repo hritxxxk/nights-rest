@@ -1,0 +1,58 @@
+# =========================
+# Build / Compile Output
+# =========================
+build/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.dylib
+
+# =========================
+# IDE / Editor junk
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# =========================
+# Logs / Temp
+# =========================
+*.log
+*.tmp
+
+# =========================
+# Archives / exports
+# =========================
+archives/*.csv
+archives/*.tmp
+
+# =========================
+# Python junk (just in case)
+# =========================
+__pycache__/
+*.pyc
+
+# =========================
+# Node / frontend junk (just in case)
+# =========================
+node_modules/
+dist/
+.cache/
+
+CLAUDE.md
+QWEN.md
+GEMINI.md
+README.md
+STABLE_VERSION.txt

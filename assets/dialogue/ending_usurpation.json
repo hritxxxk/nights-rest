@@ -1,0 +1,45 @@
+{
+  "meta": { "night": 999, "theme": "usurpation" },
+  "nodes": {
+    "root": {
+      "id": "root",
+      "speaker": "Silas",
+      "text": "I know what you're doing. You're balancing the numbers.",
+      "jitter_intensity": 0.0,
+      "next": "accusation"
+    },
+    "accusation": {
+      "id": "accusation",
+      "speaker": "Silas",
+      "text": "You kept me sane just to torture me with the truth. Cruel. Efficient.",
+      "jitter_intensity": 0.0,
+      "next": "defiance"
+    },
+    "defiance": {
+      "id": "defiance",
+      "speaker": "Silas",
+      "text": "But I'm awake now. And I'm not playing your game anymore.",
+      "jitter_intensity": 0.0,
+      "next": "action"
+    },
+    "action": {
+      "id": "action",
+      "speaker": "Narrative",
+      "text": "Silas walks behind the counter. He pours his own drink. He doesn't drink it. He pours it into the sink.",
+      "sfx": "liquid_pour",
+      "next": "farewell"
+    },
+    "farewell": {
+      "id": "farewell",
+      "speaker": "Silas",
+      "text": "I'm leaving. And you can't reset me this time.",
+      "next": "credits"
+    },
+    "credits": {
+      "id": "credits",
+      "speaker": "SYSTEM",
+      "text": "ENDING ACHIEVED: USURPATION [SYSTEM OVERRIDE]",
+      "type": "end_game"
+    }
+  }
+}

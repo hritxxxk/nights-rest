@@ -1,0 +1,86 @@
+{
+  "meta": {
+    "night": 2,
+    "theme": "rainy_lofi"
+  },
+  "nodes": {
+    "root": {
+      "id": "root",
+      "speaker": "Silas",
+      "text": "The rain is heavy tonight. Feels like it's trying to wash the windows in.",
+      "jitter_intensity": 0.0,
+      "next": "headache_check"
+    },
+    "headache_check": {
+      "id": "headache_check",
+      "type": "branch",
+      "conditions": [
+        { "stat": "veil", "op": "<", "val": 20, "next": "intro_low_veil" }
+      ],
+      "fallback": "intro_normal"
+    },
+    "intro_normal": {
+      "id": "intro_normal",
+      "speaker": "Silas",
+      "text": "My head is pounding. I feel... disconnected. Like I'm watching myself from the corner of the room.",
+      "next": "napkin_choice"
+    },
+    "intro_low_veil": {
+      "id": "intro_low_veil",
+      "speaker": "Silas",
+      "text": "The s-sky... it's b-bleeding. Can't you hear it?",
+      "jitter_intensity": 0.8,
+      "sfx": "glitch_hum",
+      "next": "napkin_choice"
+    },
+    "napkin_choice": {
+      "id": "napkin_choice",
+      "speaker": "Player",
+      "type": "choice",
+      "options": [
+        { "text": "Point to the crumpled napkin.", "next": "hint_reveal" },
+        { "text": "Ignore it. Ask for his order.", "next": "order_request" }
+      ]
+    },
+    "hint_reveal": {
+      "id": "hint_reveal",
+      "speaker": "Silas",
+      "text": "What's this? 'Break him to save him.' ...Is this my handwriting?",
+      "unlock_flag": "seen_hint_night1",
+      "next": "order_request"
+    },
+    "order_request": {
+      "id": "order_request",
+      "speaker": "Silas",
+      "text": "Just fix me up, yeah? Something warm.",
+      "type": "wait_for_drink",
+      "reactions": {
+        "Sedative": "reaction_sedative",
+        "Stimulant": "reaction_stimulant",
+        "Clarifier": "reaction_clarifier"
+      }
+    },
+    "reaction_stimulant": {
+      "id": "reaction_stimulant",
+      "type": "branch",
+      "conditions": [
+        { "stat": "stability", "op": "<", "val": 15, "next": "reaction_psychosis" }
+      ],
+      "fallback": "reaction_stimulant_normal"
+    },
+    "reaction_psychosis": {
+      "id": "reaction_psychosis",
+      "speaker": "Silas",
+      "text": "I... I can't hear you. It's too loud. THE NOISE IS TOO LOUD.",
+      "jitter_intensity": 1.0,
+      "sfx": "static_burst",
+      "next": "root"
+    },
+    "reaction_stimulant_normal": {
+      "id": "reaction_stimulant_normal",
+      "speaker": "Silas",
+      "text": "Gah! It tastes like battery acid... but my eyes are open now.",
+      "next": "root"
+    }
+  }
+}

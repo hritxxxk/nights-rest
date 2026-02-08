@@ -1,0 +1,39 @@
+{
+  "meta": { "night": 999, "theme": "rainy_lofi" },
+  "nodes": {
+    "root": {
+      "id": "root",
+      "speaker": "Silas",
+      "text": "Well. That's it, I guess.",
+      "jitter_intensity": 0.0,
+      "next": "forgetting"
+    },
+    "forgetting": {
+      "id": "forgetting",
+      "speaker": "Silas",
+      "text": "I feel like I'm forgetting something important. Like I left the stove on.",
+      "jitter_intensity": 0.2,
+      "next": "shrug"
+    },
+    "shrug": {
+      "id": "shrug",
+      "speaker": "Silas",
+      "text": "Oh well. Same time next week?",
+      "jitter_intensity": 0.0,
+      "next": "empty_cafe"
+    },
+    "empty_cafe": {
+      "id": "empty_cafe",
+      "speaker": "Narrative",
+      "text": "He leaves. The cafe feels empty. You survived, but you solved nothing.",
+      "sfx": "door_close",
+      "next": "credits"
+    },
+    "credits": {
+      "id": "credits",
+      "speaker": "SYSTEM",
+      "text": "ENDING ACHIEVED: LIMBO [UNRESOLVED]",
+      "type": "end_game"
+    }
+  }
+}

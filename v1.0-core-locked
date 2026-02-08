@@ -1,0 +1,14 @@
+# Core Locked: v1.0-core-locked
+Date: December 28, 2025
+Status: All systems compliant with specification
+Systems:
+- GameState: Complete
+- DrinkSystem: Complete  
+- DialogueToneSystem: Complete
+- NightManager: Complete
+- KnowledgeSystem: Complete
+- EndingResolver: Complete
+- EntropySystem: Complete
+- Game: Complete (execution flow)
+Tests: 61/61 passing
+Audit: All spec compliance checks passed

@@ -1,0 +1,40 @@
+{
+  "meta": { "night": 999, "theme": "horror" },
+  "nodes": {
+    "root": {
+      "id": "root",
+      "speaker": "Silas",
+      "text": "GET IT OUT! GET IT OUT OF MY HEAD!",
+      "jitter_intensity": 1.2,
+      "sfx": "static_burst",
+      "next": "realization"
+    },
+    "realization": {
+      "id": "realization",
+      "speaker": "Silas",
+      "text": "The sky isn't real! It's painted on! I can see the brush strokes!",
+      "jitter_intensity": 1.5,
+      "next": "fourth_wall"
+    },
+    "fourth_wall": {
+      "id": "fourth_wall",
+      "speaker": "Silas",
+      "text": "Don't you see it? The giant eye looking down? IT'S YOU!",
+      "jitter_intensity": 2.0,
+      "next": "collapse"
+    },
+    "collapse": {
+      "id": "collapse",
+      "speaker": "Narrative",
+      "text": "He claws at his eyes to stop seeing the UI. He collapses. The truth was too heavy.",
+      "sfx": "body_fall",
+      "next": "credits"
+    },
+    "credits": {
+      "id": "credits",
+      "speaker": "SYSTEM",
+      "text": "ENDING ACHIEVED: SACRIFICE [TOTAL PSYCHOSIS]",
+      "type": "end_game"
+    }
+  }
+}

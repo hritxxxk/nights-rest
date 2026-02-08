@@ -1,0 +1,156 @@
+{
+  "meta": {
+    "night": 1,
+    "theme": "hyper_normal_rain",
+    "description": "The Hook. Incorporating Tone Reactivity."
+  },
+  "nodes": {
+    "root": {
+      "id": "root",
+      "speaker": "Silas",
+      "text": "You get many nights like this?",
+      "jitter_intensity": 0.0,
+      "next": "stranger_entry"
+    },
+    
+    "stranger_entry": {
+      "id": "stranger_entry",
+      "speaker": "Silas",
+      "text": "Hey you there, can I get something warm?",
+      "jitter_intensity": 0.0,
+      "next": "observation"
+    },
+
+    "observation": {
+      "id": "observation",
+      "speaker": "Silas",
+      "text": "Funny how it's... a bit quiet in here.",
+      "next": "napkin_discovery"
+    },
+
+    "napkin_discovery": {
+      "id": "napkin_discovery",
+      "speaker": "Silas",
+      "text": "Hm?",
+      "sfx": "paper_rustle",
+      "next": "napkin_read"
+    },
+
+    "napkin_read": {
+      "id": "napkin_read",
+      "speaker": "The Note",
+      "text": "Sisyphus smiles. Stone rises.",
+      "unlock_flag": "seen_hint_night1",
+      "jitter_intensity": 0.0,
+      "next": "napkin_reaction"
+    },
+
+    "napkin_reaction": {
+      "id": "napkin_reaction",
+      "speaker": "Silas",
+      "text": "Weird poetry.",
+      "next": "order_request"
+    },
+
+    "order_request": {
+      "id": "order_request",
+      "speaker": "Silas",
+      "text": "I need a drink.",
+      "type": "wait_for_drink",
+      "reactions": {
+        "Sedative": "react_sedative",
+        "Stimulant": "react_stimulant",
+        "Clarifier": "react_clarifier"
+      }
+    },
+
+    "react_sedative": {
+      "id": "react_sedative",
+      "type": "branch",
+      "conditions": [
+        { "stat": "last_tone", "op": "==", "val": "PROBE", "next": "react_sedative_probe" }
+      ],
+      "fallback": "react_sedative_normal"
+    },
+
+    "react_sedative_probe": {
+      "id": "react_sedative_probe",
+      "speaker": "Silas",
+      "text": "Please don't question me. Just let me have the Trina's Stagnation in peace.",
+      "next": "closing_stable"
+    },
+
+    "react_sedative_normal": {
+      "id": "react_sedative_normal",
+      "speaker": "Silas",
+      "text": "Trina's Stagnation. Mmh. That settles the nerves. Thanks for the silence.",
+      "sfx": "sigh_relief",
+      "next": "closing_stable"
+    },
+
+    "react_stimulant": {
+      "id": "react_stimulant",
+      "type": "branch",
+      "conditions": [
+        { "stat": "stability", "op": "<", "val": 15, "next": "reaction_psychosis" },
+        { "stat": "last_tone", "op": "==", "val": "COMFORT", "next": "react_stimulant_comfort" }
+      ],
+      "fallback": "react_stimulant_normal"
+    },
+
+    "react_stimulant_comfort": {
+      "id": "react_stimulant_comfort",
+      "speaker": "Silas",
+      "text": "You say it's going to be okay... but this Frenzied Blood tastes like panic.",
+      "jitter_intensity": 0.3,
+      "next": "closing_unsettled"
+    },
+
+    "reaction_psychosis": {
+      "id": "reaction_psychosis",
+      "speaker": "Silas",
+      "text": "I- the words. The words are vibrating.",
+      "jitter_intensity": 0.8,
+      "sfx": "static_burst",
+      "next": "closing_unstable"
+    },
+
+    "react_stimulant_normal": {
+      "id": "react_stimulant_normal",
+      "speaker": "Silas",
+      "text": "Frenzied Blood? ...It tastes like iron.",
+      "jitter_intensity": 0.2,
+      "sfx": "clock_tick_amplified",
+      "next": "closing_unsettled"
+    },
+
+    "react_clarifier": {
+      "id": "react_clarifier",
+      "speaker": "Silas",
+      "text": "Draught of Regression. Feels like nothing.",
+      "jitter_intensity": 0.0,
+      "next": "closing_stable"
+    },
+
+    "closing_stable": {
+      "id": "closing_stable",
+      "speaker": "Silas",
+      "text": "I think I'll head off for the night.",
+      "next": "END_NIGHT"
+    },
+
+    "closing_unsettled": {
+      "id": "closing_unsettled",
+      "speaker": "Silas",
+      "text": "Maybe I should go... but the rain is worse now.",
+      "next": "END_NIGHT"
+    },
+
+    "closing_unstable": {
+      "id": "closing_unstable",
+      "speaker": "Silas",
+      "text": "I don't want to stay here for much longer.",
+      "next": "END_NIGHT"
+    }
+  }
+}

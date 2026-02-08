@@ -1,0 +1,39 @@
+{
+  "meta": { "night": 999, "theme": "rainy_lofi" },
+  "nodes": {
+    "root": {
+      "id": "root",
+      "speaker": "Silas",
+      "text": "That was a great drink. I feel... perfect.",
+      "jitter_intensity": 0.0,
+      "next": "home"
+    },
+    "home": {
+      "id": "home",
+      "speaker": "Silas",
+      "text": "I think I'll head home. Get some rest. Big day tomorrow.",
+      "jitter_intensity": 0.0,
+      "next": "deja_vu"
+    },
+    "deja_vu": {
+      "id": "deja_vu",
+      "speaker": "Silas",
+      "text": "Déjà vu. Have we said this before? ...Never mind. See you tomorrow, friend.",
+      "jitter_intensity": 0.1,
+      "next": "reset"
+    },
+    "reset": {
+      "id": "reset",
+      "speaker": "Narrative",
+      "text": "The bell chimes. The rain continues. The calendar on the wall flips back to Night 1.",
+      "sfx": "bell_chime",
+      "next": "credits"
+    },
+    "credits": {
+      "id": "credits",
+      "speaker": "SYSTEM",
+      "text": "ENDING ACHIEVED: THE LOOP [CYCLICAL STAGNATION]",
+      "type": "end_game"
+    }
+  }
+}
