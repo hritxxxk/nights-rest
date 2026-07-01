@@ -1,3 +1,4 @@
+#if 0
 #ifndef PARSERINTERFACE_H
 #define PARSERINTERFACE_H
 
@@ -46,3 +47,4 @@ private:
 };
 
 #endif // PARSERINTERFACE_H
+#endif

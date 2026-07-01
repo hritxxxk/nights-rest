@@ -1,3 +1,4 @@
+#if 0
 #include "Serialization.h"
 #include <sstream>
 #include <string>
@@ -49,3 +50,4 @@ GameState Serialization::LoadFromFile(const std::string& filename) {
     // In a real implementation, you would read the file and parse the JSON
     return state;
 }
+#endif

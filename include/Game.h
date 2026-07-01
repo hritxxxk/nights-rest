@@ -19,7 +19,7 @@ public:
 
 private:
     // Helper to apply tone modifiers correctly
-    static void ApplyToneEffects(GameState& state, DialogueTone tone, float baseStabilityDelta, float baseInsightDelta);
+    // static void ApplyToneEffects(GameState& state, DialogueTone tone, float baseStabilityDelta, float baseInsightDelta);  // COMMENTED: never defined or called
 };
 
 #endif // GAME_H

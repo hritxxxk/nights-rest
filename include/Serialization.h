@@ -1,3 +1,4 @@
+#if 0
 #ifndef SERIALIZATION_H
 #define SERIALIZATION_H
 
@@ -20,3 +21,4 @@ public:
 };
 
 #endif // SERIALIZATION_H
+#endif

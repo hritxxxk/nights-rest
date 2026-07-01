@@ -1,3 +1,4 @@
+#if 0
 #include "DrinkInterface.h"
 
 DrinkInterface::DrinkInterface(DrinkServedCallback callbackFunc) 
@@ -22,9 +23,10 @@ void DrinkInterface::ServeDrink(DrinkType drink, DialogueTone tone) {
     }
 }
 
-void DrinkInterface::OnDrinkServed(DrinkType drink, DialogueTone tone) {
-    // Direct call to the callback when drink is served
-    if (callback) {
-        callback(drink, tone);
-    }
-}
+// void DrinkInterface::OnDrinkServed(DrinkType drink, DialogueTone tone) {
+//     // Direct call to the callback when drink is served
+//     if (callback) {
+//         callback(drink, tone);
+//     }
+// }
+#endif

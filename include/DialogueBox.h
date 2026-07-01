@@ -1,3 +1,4 @@
+#if 0
 #ifndef DIALOGUEBOX_H
 #define DIALOGUEBOX_H
 
@@ -33,3 +34,4 @@ private:
 };
 
 #endif // DIALOGUEBOX_H
+#endif

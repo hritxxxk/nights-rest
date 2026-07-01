@@ -22,10 +22,10 @@ void DialogueToneSystem::ApplyToneModifiers(GameState& state, DialogueTone tone,
     }
 }
 
-void DialogueToneSystem::ApplyTone(GameState& state, DialogueTone tone) {
-    // This function would be called after a drink is applied to modify the state based on tone
-    // For now, we'll implement the core modifier functionality in ApplyToneModifiers
-}
+// void DialogueToneSystem::ApplyTone(GameState& state, DialogueTone tone) {
+//     // This function would be called after a drink is applied to modify the state based on tone
+//     // For now, we'll implement the core modifier functionality in ApplyToneModifiers
+// }  // COMMENTED: never called
 
 float DialogueToneSystem::Clamp(float value) {
     if (value < 0.0f) {

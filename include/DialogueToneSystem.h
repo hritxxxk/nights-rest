@@ -9,7 +9,7 @@ public:
     static void ApplyToneModifiers(GameState& state, DialogueTone tone, float& stabilityDelta, float& insightDelta);
     
     // Apply tone to the final drink result
-    static void ApplyTone(GameState& state, DialogueTone tone);
+    // static void ApplyTone(GameState& state, DialogueTone tone);  // COMMENTED: defined but never called
 
 private:
     static float Clamp(float value);

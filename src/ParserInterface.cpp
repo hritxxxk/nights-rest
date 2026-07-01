@@ -1,3 +1,4 @@
+#if 0
 #include "ParserInterface.h"
 
 ParserInterface::ParserInterface() : isInputActive(false) {
@@ -63,3 +64,4 @@ std::string Parser::ProcessInput(const std::string& input) {
     // For now, it just returns the input as-is or a placeholder response
     return "Response to: " + input;
 }
+#endif

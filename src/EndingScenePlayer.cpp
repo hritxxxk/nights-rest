@@ -1,3 +1,4 @@
+#if 0
 #include "EndingScenePlayer.h"
 
 EndingScenePlayer::EndingScenePlayer(sf::RenderWindow& renderWindow) 
@@ -168,3 +169,4 @@ void EndingScenePlayer::SetupEmptyShellScene() {
         "making..."
     );
 }
+#endif

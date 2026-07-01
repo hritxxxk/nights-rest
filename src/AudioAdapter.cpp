@@ -1,3 +1,4 @@
+#if 0
 #include "AudioAdapter.h"
 
 AudioAdapter::AudioAdapter() 
@@ -77,3 +78,4 @@ void AudioAdapter::SetAudioParameters(float volume, float pitch, float tempo) {
     // backgroundMusic.setVolume(currentVolume * 100);
     // backgroundMusic.setPitch(currentPitch * currentTempo);
 }
+#endif

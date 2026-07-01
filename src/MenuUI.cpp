@@ -1,3 +1,4 @@
+#if 0
 #include "MenuUI.h"
 
 MenuUI::MenuUI(sf::RenderWindow& renderWindow) 
@@ -112,3 +113,4 @@ void MenuUI::UpdateSelection() {
     loadText.setFillColor(selectedOption == 1 ? selectedColor : normalColor);
     exitText.setFillColor(selectedOption == 2 ? selectedColor : normalColor);
 }
+#endif

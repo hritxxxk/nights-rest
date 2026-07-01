@@ -84,24 +84,24 @@ void DrinkSystem::GetBaseDrinkEffects(DrinkType drink, float& stability, float& 
     
     switch (drink) {
         case DrinkType::Sedative:
-            stability = 8.0f;   // +Stability
-            veil = 12.0f;        // +Veil
+            stability = 10.0f;  // +Stability (v1.3: was 8)
+            veil = 6.0f;        // +Veil (v1.3: was 12)
             dependency = 8.0f;  // +Dependency (cost)
-            insight = 0.0f;      // No insight
+            insight = 0.0f;     // No insight
             break;
 
         case DrinkType::Stimulant:
-            stability = -8.0f;  // -Stability
-            veil = -4.0f;       // -Veil
-            dependency = 0.0f;   // No dependency
-            insight = 20.0f;     // +Insight (primary effect)
+            stability = -6.0f;  // -Stability (v1.3: was -8)
+            veil = -10.0f;      // -Veil (v1.3: was -4)
+            dependency = 0.0f;  // No dependency
+            insight = 20.0f;    // +Insight (primary effect)
             break;
 
         case DrinkType::Clarifier:
-            stability = -12.0f;  // -Stability (cost)
-            veil = -6.0f;       // -Veil
-            dependency = -40.0f; // -Dependency (primary effect - detox)
-            insight = 0.0f;      // No insight
+            stability = -6.0f;  // -Stability (v1.3: was -12)
+            veil = -10.0f;      // -Veil (v1.3: was -6)
+            dependency = -40.0f;// -Dependency (primary effect - detox)
+            insight = 0.0f;     // No insight
             break;
     }
 }

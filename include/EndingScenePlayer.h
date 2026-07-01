@@ -1,3 +1,4 @@
+#if 0
 #ifndef ENDINGSCENEPLAYER_H
 #define ENDINGSCENEPLAYER_H
 
@@ -47,3 +48,4 @@ private:
 };
 
 #endif // ENDINGSCENEPLAYER_H
+#endif

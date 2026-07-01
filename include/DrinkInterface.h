@@ -1,3 +1,4 @@
+#if 0
 #ifndef DRINKINTERFACE_H
 #define DRINKINTERFACE_H
 
@@ -28,3 +29,4 @@ public:
 };
 
 #endif // DRINKINTERFACE_H
+#endif

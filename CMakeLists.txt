@@ -15,10 +15,10 @@ set(CORE_SOURCES
     src/EndingResolver.cpp
     src/EntropySystem.cpp
     src/Game.cpp
-    src/Serialization.cpp
+#    src/Serialization.cpp  # COMMENTED: dead code
     src/CozyNookGame.cpp
-    src/DrinkInterface.cpp
-    src/SaveManager.cpp
+#    src/DrinkInterface.cpp  # COMMENTED: dead code
+#    src/SaveManager.cpp  # COMMENTED: dead code
     src/EnvironmentMemorySystem.cpp
     src/ReactionMetadataSystem.cpp
     src/FeedbackEventSystem.cpp
@@ -30,10 +30,10 @@ set(CORE_SOURCES
 
 # Graphics source files (for main executable only)
 set(GRAPHICS_SOURCES
-    src/DialogueBox.cpp
-    src/ParserInterface.cpp
-    src/EndingScenePlayer.cpp
-    src/MenuUI.cpp
+#    src/DialogueBox.cpp  # COMMENTED: dead code
+#    src/ParserInterface.cpp  # COMMENTED: dead code
+#    src/EndingScenePlayer.cpp  # COMMENTED: dead code
+#    src/MenuUI.cpp  # COMMENTED: dead code
     src/UIDialogueArea.cpp
     src/UIChoiceArea.cpp
     src/UIEnvironmentArea.cpp
@@ -46,8 +46,8 @@ set(GRAPHICS_SOURCES
 set(ALL_SOURCES
     ${CORE_SOURCES}
     ${GRAPHICS_SOURCES}
-    src/EnvironmentRenderer.cpp
-    src/AudioAdapter.cpp
+#    src/EnvironmentRenderer.cpp  # COMMENTED: dead code
+#    src/AudioAdapter.cpp  # COMMENTED: dead code
 )
 
 # Main executable

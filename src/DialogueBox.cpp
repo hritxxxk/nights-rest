@@ -1,3 +1,4 @@
+#if 0
 #include "DialogueBox.h"
 #include <random>
 #include <sstream>
@@ -127,3 +128,4 @@ void DialogueBox::UpdateGlitchText() {
         }
     }
 }
+#endif

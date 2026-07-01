@@ -31,8 +31,8 @@ void testDrinkSystemSedative() {
     GameState state;
     DrinkSystem::ApplyDrink(state, DrinkType::Sedative);
 
-    TestFramework::assertEquals(58.0f, state.stability, "Sedative increases stability by 8");
-    TestFramework::assertEquals(62.0f, state.veil, "Sedative increases veil by 12");
+    TestFramework::assertEquals(60.0f, state.stability, "Sedative increases stability by 10");
+    TestFramework::assertEquals(56.0f, state.veil, "Sedative increases veil by 6");
     TestFramework::assertEquals(8.0f, state.dependency, "Sedative increases dependency by 8");
     TestFramework::assertEquals(0.0f, state.insight, "Sedative doesn't change insight");
 }
@@ -41,8 +41,8 @@ void testDrinkSystemStimulant() {
     GameState state;
     DrinkSystem::ApplyDrink(state, DrinkType::Stimulant);
 
-    TestFramework::assertEquals(42.0f, state.stability, "Stimulant decreases stability by 8");
-    TestFramework::assertEquals(46.0f, state.veil, "Stimulant decreases veil by 4");
+    TestFramework::assertEquals(44.0f, state.stability, "Stimulant decreases stability by 6");
+    TestFramework::assertEquals(40.0f, state.veil, "Stimulant decreases veil by 10");
     TestFramework::assertEquals(0.0f, state.dependency, "Stimulant doesn't change dependency");
     TestFramework::assertEquals(20.0f, state.insight, "Stimulant increases insight by 20");
 }
@@ -52,9 +52,9 @@ void testDrinkSystemClarifier() {
     state.dependency = 50.0f; // Start with some dependency
     DrinkSystem::ApplyDrink(state, DrinkType::Clarifier);
 
-    TestFramework::assertEquals(38.0f, state.stability, "Clarifier decreases stability by 12");
-    TestFramework::assertEquals(44.0f, state.veil, "Clarifier decreases veil by 6");
-    TestFramework::assertEquals(25.0f, state.dependency, "Clarifier decreases dependency by 25");
+    TestFramework::assertEquals(44.0f, state.stability, "Clarifier decreases stability by 6");
+    TestFramework::assertEquals(40.0f, state.veil, "Clarifier decreases veil by 10");
+    TestFramework::assertEquals(10.0f, state.dependency, "Clarifier decreases dependency by 40");
     TestFramework::assertEquals(0.0f, state.insight, "Clarifier doesn't change insight");
 }
 
@@ -66,7 +66,7 @@ void testDrinkSystemClamping() {
     TestFramework::assertEquals(100.0f, state.stability, "Stability clamped to 100");
     
     state.stability = 5.0f;
-    DrinkSystem::ApplyDrink(state, DrinkType::Stimulant); // Would push stability to -10, should clamp to 0
+    DrinkSystem::ApplyDrink(state, DrinkType::Stimulant); // Would push stability to -1, should clamp to 0
     if (state.stability < 0.0f) state.stability = 0.0f; // Manual clamp since ApplyDrink clamps after the fact
     
     // Reset for proper test
@@ -105,7 +105,7 @@ void testDialogueToneComfort() {
 
     DialogueToneSystem::ApplyToneModifiers(state, DialogueTone::Comfort, stabilityDelta, insightDelta);
 
-    TestFramework::assertEquals(11.2f, stabilityDelta, "Comfort adds 12% to stability");
+    TestFramework::assertEquals(16.0f, stabilityDelta, "Comfort adds +6 flat to stability");
     TestFramework::assertEquals(0.0f, insightDelta, "Comfort sets insight gain to 0");
 }
 
@@ -114,7 +114,7 @@ void testNightManagerEntropyCost() {
     TestFramework::assertEquals(0.5, NightManager::GetEntropyCost(3), "Night 3 entropy cost is 0.5");
     TestFramework::assertEquals(2, NightManager::GetEntropyCost(4), "Night 4 entropy cost is 2");
     TestFramework::assertEquals(2, NightManager::GetEntropyCost(6), "Night 6 entropy cost is 2");
-    TestFramework::assertEquals(4, NightManager::GetEntropyCost(7), "Night 7 entropy cost is 4");
+    TestFramework::assertEquals(3, NightManager::GetEntropyCost(7), "Night 7 entropy cost is 3");
 }
 
 void testNightManagerAdvanceNight() {
@@ -268,7 +268,7 @@ void testEntropySystemApplyEntropy() {
     state.stability = 50.0f;
     EntropySystem::ApplyEntropy(state);
 
-    TestFramework::assertEquals(46.0f, state.stability, "Entropy applies -4 stability on night 7");
+    TestFramework::assertEquals(47.0f, state.stability, "Entropy applies -3 stability on night 7");
 }
 
 void testEntropySystemIdleTime() {

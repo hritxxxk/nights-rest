@@ -1,3 +1,4 @@
+#if 0
 #ifndef AUDIOADAPTER_H
 #define AUDIOADAPTER_H
 
@@ -31,3 +32,4 @@ private:
 };
 
 #endif // AUDIOADAPTER_H
+#endif

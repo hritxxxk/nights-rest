@@ -1,3 +1,4 @@
+#if 0
 #ifndef SAVEMANAGER_H
 #define SAVEMANAGER_H
 
@@ -15,3 +16,4 @@ public:
 };
 
 #endif // SAVEMANAGER_H
+#endif

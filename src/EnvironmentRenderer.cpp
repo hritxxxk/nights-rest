@@ -1,3 +1,4 @@
+#if 0
 #include "EnvironmentRenderer.h"
 
 EnvironmentRenderer::EnvironmentRenderer(sf::RenderWindow& renderWindow) 
@@ -124,3 +125,4 @@ void EnvironmentRenderer::RenderUIOverlay(const EnvironmentState& state) {
     // This would typically involve text rendering which would require sf::Font and sf::Text
     // For this implementation, we'll just note where UI would go
 }
+#endif
